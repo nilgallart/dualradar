@@ -1,0 +1,7 @@
+{
+  "name": "dualradar-apps-script-regression-tests",
+  "private": true,
+  "scripts": {
+    "test": "node tests/syntax.test.js && node tests/errors-redaction.test.js && node tests/private-prompts-boundary.test.js && node tests/stats-global-summary.test.js && node tests/stats-marker-migration.test.js && node tests/stats-sheet-migration.test.js"
+  }
+}

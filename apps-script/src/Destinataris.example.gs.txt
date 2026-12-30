@@ -1,0 +1,3 @@
+// Copy this file to Destinataris.gs and replace the placeholders.
+const DESTINATARIS = ["reader@example.com"];
+const DESTINATARI_PRINCIPAL = "sender@example.com";

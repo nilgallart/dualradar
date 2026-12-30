@@ -1,0 +1,35 @@
+# Private Apps Script recipient configuration
+apps-script/src/Destinataris.gs
+apps-script/src/PromptsPrivats.gs
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+**/credentials*.json
+**/*service-account*.json
+.clasp.json
+
+# Node.js
+node_modules/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local generated outputs
+map-service/dualradar_world_map.png
+.DS_Store
+Thumbs.db
+
+# Python tooling and build outputs
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/

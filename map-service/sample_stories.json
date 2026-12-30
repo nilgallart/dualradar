@@ -1,0 +1,42 @@
+[
+  {
+    "number": 1,
+    "headline": "Fictitious: policy announcement in Washington",
+    "place": "Washington, D.C.",
+    "country": "United States",
+    "lat": 38.9072,
+    "lon": -77.0369
+  },
+  {
+    "number": 2,
+    "headline": "Fictitious: diplomatic talks in Kyiv",
+    "place": "Kyiv",
+    "country": "Ukraine",
+    "lat": 50.4501,
+    "lon": 30.5234
+  },
+  {
+    "number": 3,
+    "headline": "Fictitious: technology-sector update in Beijing",
+    "place": "Beijing",
+    "country": "China",
+    "lat": 39.9042,
+    "lon": 116.4074
+  },
+  {
+    "number": 4,
+    "headline": "Fictitious: parliamentary story in Tokyo",
+    "place": "Tokyo",
+    "country": "Japan",
+    "lat": 35.6762,
+    "lon": 139.6503
+  },
+  {
+    "number": 5,
+    "headline": "Fictitious: economic announcement in Paris",
+    "place": "Paris",
+    "country": "France",
+    "lat": 48.8566,
+    "lon": 2.3522
+  }
+]
